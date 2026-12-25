@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hamburguesería Gatsby · Hamburguesas artesanales en Valladolid</title>
+<meta name="description" content="Hamburguesas artesanales hechas al momento. Pide para recoger o reserva tu mesa por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo">Propuesta de diseño de <b>RMCode</b> para Hamburguesería Gatsby. La carta, los precios, el horario y las opiniones son de ejemplo hasta tener los reales.</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="Gatsby, inicio"><i aria-hidden="true"></i>Gatsby</a>
+    <nav class="links" aria-label="Principal">
+      <a href="#carta">Carta</a><a href="#reservar">Reservar</a><a href="#donde">Horario y dirección</a>
+    </nav>
+    <a class="btn pri sm" href="#reservar">Reservar mesa</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="chip" id="status" role="status">Comprobando horario…</p>
+      <h1>Hamburguesas de verdad. Pide sin llamar.</h1>
+      <p class="lead">Carne seleccionada, pan que se tuesta al momento y salsas de la casa. Mira la carta, pide para recoger o reserva tu mesa desde el móvil en menos de un minuto.</p>
+      <div class="row">
+        <a class="btn pri" href="#reservar">Reservar mesa</a>
+        <a class="btn" href="#carta">Pedir para recoger</a>
+      </div>
+    </div>
+    <div class="burger" id="burger" role="button" tabindex="0" aria-label="Hamburguesa Gatsby: toca para separar las capas" aria-pressed="false">
+      <svg viewBox="0 0 320 340" aria-hidden="true">
+        <g class="layer" style="--i:0"><path d="M40 168 Q40 70 160 70 Q280 70 280 168Z" fill="#e0953a"/><circle cx="110" cy="112" r="4" fill="#fff3cf"/><circle cx="165" cy="96" r="4" fill="#fff3cf"/><circle cx="215" cy="118" r="4" fill="#fff3cf"/><circle cx="140" cy="132" r="4" fill="#fff3cf"/><circle cx="195" cy="144" r="4" fill="#fff3cf"/></g>
+        <g class="layer" style="--i:1"><path d="M30 176 q18 -22 36 0 t36 0 t36 0 t36 0 t36 0 t36 0 t36 0 v14 h-252Z" fill="#5fb04a"/></g>
+        <g class="layer" style="--i:2"><rect x="46" y="188" width="228" height="20" rx="10" fill="#e5412d"/></g>
+        <g class="layer" style="--i:3"><path d="M42 208 H278 L262 238 L240 214 L214 240 L190 214 L164 240 L140 214 L114 240 L90 214 L64 240Z" fill="#f7c331"/></g>
+        <g class="layer" style="--i:4"><rect x="36" y="228" width="248" height="34" rx="17" fill="#5a2f1b"/><rect x="60" y="236" width="40" height="6" rx="3" fill="#7a4228"/><rect x="170" y="246" width="50" height="6" rx="3" fill="#7a4228"/></g>
+        <g class="layer" style="--i:5"><path d="M44 266 H276 Q276 300 236 300 H84 Q44 300 44 266Z" fill="#d9822e"/></g>
+      </svg>
+      <ul class="capas" aria-hidden="true"><li>Pan de brioche</li><li>Lechuga</li><li>Tomate</li><li>Cheddar</li><li>Carne de ternera</li><li>Pan tostado</li></ul>
+      <p class="hint">Toca la hamburguesa</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec why">
+  <div class="wrap">
+    <h2>Hecha a mano, sin atajos</h2>
+    <div class="three">
+      <article><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="18" width="36" height="12" rx="6" fill="#5a2f1b"/><rect x="12" y="22" width="8" height="2.5" rx="1.2" fill="#9a6a48"/><rect x="26" y="25" width="10" height="2.5" rx="1.2" fill="#9a6a48"/></svg><h3>La carne</h3><p>Ternera seleccionada, picada cada mañana y hecha a la plancha al momento. Jugosa por dentro, con costra por fuera.</p></article>
+      <article><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 28 Q8 10 24 10 Q40 10 40 28Z" fill="#e0953a"/><path d="M10 31 H38 Q38 40 30 40 H18 Q10 40 10 31Z" fill="#d9822e"/></svg><h3>El pan</h3><p>Brioche que se tuesta justo antes de montar, para que aguante la salsa sin deshacerse.</p></article>
+      <article><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6 C14 20 10 26 10 32 a14 14 0 0 0 28 0 C38 26 34 20 24 6Z" fill="#d23a2a"/><circle cx="19" cy="31" r="3.5" fill="#fff" opacity=".5"/></svg><h3>Las salsas</h3><p>Salsa de la casa, barbacoa ahumada y mostaza suave. Pídelas aparte si prefieres.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="carta">
+  <div class="wrap">
+    <h2>La carta</h2>
+    <p class="sub">Toca “Añadir” en lo que te apetezca y envíanos el pedido por WhatsApp. Lo tendremos listo para recoger.</p>
+    <div class="ctrl">
+      <div class="tabs" role="tablist" aria-label="Categorías" id="tabs"></div>
+      <label class="veg"><input type="checkbox" id="veg"> Solo vegetariano</label>
+      <input class="search" id="q" type="search" placeholder="Buscar un plato" aria-label="Buscar un plato">
+    </div>
+    <ul class="menu" id="menu"></ul>
+  </div>
+</section>
+
+<section class="sec steps">
+  <div class="wrap">
+    <h2>Pedir es así de fácil</h2>
+    <ol class="pasos">
+      <li><b>Elige</b><span>Mira la carta y toca “Añadir” en lo que te apetezca.</span></li>
+      <li><b>Envía</b><span>Tu pedido llega al WhatsApp del local con todo escrito.</span></li>
+      <li><b>Recoge</b><span>Lo preparamos para la hora que digas. Sin esperas ni llamadas.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="reservar">
+  <div class="wrap res">
+    <div>
+      <h2>Reserva tu mesa</h2>
+      <p class="sub">Elige día y hora. Solo te mostramos las horas en las que estamos abiertos.</p>
+      <form class="card" id="resForm" novalidate>
+        <label class="f">Nombre
+          <input id="rName" autocomplete="name" required>
+        </label>
+        <div class="two">
+          <label class="f">Fecha
+            <input id="rDate" type="date" required>
+          </label>
+          <div>
+            <span class="label-text">Personas</span>
+            <div class="pers">
+              <button type="button" id="pm" aria-label="Menos personas">−</button>
+              <input id="rPers" type="number" min="1" max="12" value="2" aria-label="Número de personas">
+              <button type="button" id="pp" aria-label="Más personas">+</button>
+            </div>
+          </div>
+        </div>
+        <p class="label-text">Hora</p>
+        <div class="slots" id="slots" role="group" aria-label="Horas disponibles"></div>
+        <label class="f">Alergias o comentarios (opcional)
+          <textarea id="rNote"></textarea>
+        </label>
+        <p class="err" id="rErr" role="alert"></p>
+        <button class="btn pri" type="submit">Enviar reserva por WhatsApp</button>
+      </form>
+    </div>
+    <aside class="aside">
+      <h3>Antes de reservar</h3>
+      <p>Mantenemos tu mesa 15 minutos. Si vais a tardar, escríbenos y la guardamos.</p>
+      <p>Para grupos de más de 12 personas, usa el campo de comentarios y te respondemos con opciones de menú.</p>
+      <p class="note">Las horas tachadas ya están completas.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="sec" id="donde">
+  <div class="wrap where">
+    <div>
+      <h2>Horario</h2>
+      <p class="sub">Hoy aparece resaltado.</p>
+      <table class="h" id="hours"></table>
+    </div>
+    <div class="map" aria-label="Ubicación">
+      <div class="addr">
+        <b>Av. Ramón Pradera, 12</b>
+        <span class="note">47009 Valladolid</span><br>
+        <a class="btn sm btn-mapa" id="mapLink" target="_blank" rel="noopener" href="#">Cómo llegar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <h2>Lo que dicen en la mesa</h2>
+    <p class="sub">Opiniones de ejemplo para mostrar cómo quedaría esta sección.</p>
+    <div class="quotes">
+      <blockquote>La Gatsby está brutal y las patatas con cheddar, mejor aún. Repetimos.<cite>Clara, cena de viernes</cite></blockquote>
+      <blockquote>Pedí para recoger y estaba todo listo a la hora exacta. Muy cómodo.<cite>Jorge, comida para llevar</cite></blockquote>
+      <blockquote>Fuimos seis y nos guardaron mesa sin problema. Todo muy rápido.<cite>Familia Ruiz, cumpleaños</cite></blockquote>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Hamburguesería Gatsby</b><br>Av. Ramón Pradera, 12 · Valladolid<br>WhatsApp de reservas y pedidos</div>
+    <div>Propuesta de web diseñada por <a href="#">RMCode</a>.</div>
+  </div>
+</footer>
+
+<div class="bar" id="bar" role="region" aria-label="Tu pedido">
+  <span id="barTxt"></span>
+  <button class="btn" id="openOrder" type="button">Ver pedido</button>
+</div>
+
+<dialog id="orderDlg" aria-labelledby="oTitle">
+  <form class="dlg" id="orderForm" method="dialog" novalidate>
+    <button class="x" type="button" id="oClose" aria-label="Cerrar">×</button>
+    <h3 id="oTitle">Tu pedido</h3>
+    <ul class="lines" id="oLines"></ul>
+    <div class="tot"><span>Total</span><span id="oTotal"></span></div>
+    <div class="seg" role="radiogroup" aria-label="Cómo lo quieres">
+      <label><input type="radio" name="mode" value="para recoger" checked><span>Para recoger</span></label>
+      <label><input type="radio" name="mode" value="para comer en el local"><span>Comer aquí</span></label>
+    </div>
+    <label class="f">Nombre
+      <input id="oName" autocomplete="name" required>
+    </label>
+    <p class="err" id="oErr" role="alert"></p>
+    <button class="btn pri btn-ancho" type="submit">Enviar pedido por WhatsApp</button>
+  </form>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
